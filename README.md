@@ -163,21 +163,21 @@ When I'm not writing low-level systems or crafting desktop apps, you'll find me:
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
-| 1 | JavaScript | **34.04%** | ███████░░░░░░░░░░░░░ | 5 | 3.17 MiB |
-| 2 | Python | **20.70%** | ████░░░░░░░░░░░░░░░░ | 5 | 1.93 MiB |
-| 3 | TypeScript | **19.24%** | ████░░░░░░░░░░░░░░░░ | 2 | 1.79 MiB |
-| 4 | C++ | **11.18%** | ██░░░░░░░░░░░░░░░░░░ | 19 | 1.04 MiB |
-| 5 | CSS | **6.88%** | █░░░░░░░░░░░░░░░░░░░ | 8 | 656.18 KiB |
-| 6 | HTML | **6.00%** | █░░░░░░░░░░░░░░░░░░░ | 12 | 572.04 KiB |
-| 7 | Java | **0.72%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 68.76 KiB |
-| 8 | Inno Setup | **0.71%** | ░░░░░░░░░░░░░░░░░░░░ | 2 | 67.91 KiB |
+| 1 | JavaScript | **33.97%** | ███████░░░░░░░░░░░░░ | 6 | 3.20 MiB |
+| 2 | Python | **21.22%** | ████░░░░░░░░░░░░░░░░ | 6 | 2.00 MiB |
+| 3 | TypeScript | **19.04%** | ████░░░░░░░░░░░░░░░░ | 2 | 1.79 MiB |
+| 4 | C++ | **11.06%** | ██░░░░░░░░░░░░░░░░░░ | 19 | 1.04 MiB |
+| 5 | CSS | **6.81%** | █░░░░░░░░░░░░░░░░░░░ | 8 | 656.18 KiB |
+| 6 | HTML | **5.95%** | █░░░░░░░░░░░░░░░░░░░ | 13 | 573.49 KiB |
+| 7 | Java | **0.71%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 68.76 KiB |
+| 8 | Inno Setup | **0.70%** | ░░░░░░░░░░░░░░░░░░░░ | 2 | 67.91 KiB |
 | 9 | NSIS | **0.37%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 35.40 KiB |
 | 10 | PowerShell | **0.08%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 7.33 KiB |
 
-**Languages found:** 12 · **Repositories scanned:** 42 (34 with language data, 0 accessible private, 2 forks) · **Detected code:** 9.31 MiB.
+**Languages found:** 12 · **Repositories scanned:** 43 (35 with language data, 0 accessible private, 2 forks) · **Detected code:** 9.41 MiB.
 **Other 2 languages:** 0.09% of detected code.
 
-**Last successful refresh:** 09 Dec 2026, 01:53:55 UTC · 09 Dec 2026, 03:53:55 EET (Kyiv)
+**Last successful refresh:** 09 Dec 2026, 14:58:24 UTC · 09 Dec 2026, 16:58:24 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all languages (not only the top ten), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
