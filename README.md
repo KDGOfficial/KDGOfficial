@@ -177,7 +177,7 @@ When I'm not writing low-level systems or crafting desktop apps, you'll find me:
 **Languages found:** 12 · **Repositories scanned:** 43 (35 with language data, 0 accessible private, 2 forks) · **Detected code:** 10.35 MiB.
 **Other 2 languages:** 0.08% of detected code.
 
-**Last successful refresh:** 20 Dec 2026, 22:29:34 UTC · 21 Dec 2026, 00:29:34 EET (Kyiv)
+**Last successful refresh:** 21 Dec 2026, 02:15:28 UTC · 21 Dec 2026, 04:15:28 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all languages (not only the top ten), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
