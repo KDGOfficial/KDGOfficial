@@ -164,7 +164,7 @@ When I'm not writing low-level systems or crafting desktop apps, you'll find me:
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
 | 1 | JavaScript | **33.15%** | ███████░░░░░░░░░░░░░ | 6 | 3.62 MiB |
-| 2 | TypeScript | **24.00%** | █████░░░░░░░░░░░░░░░ | 2 | 2.62 MiB |
+| 2 | TypeScript | **24.01%** | █████░░░░░░░░░░░░░░░ | 2 | 2.62 MiB |
 | 3 | Python | **20.09%** | ████░░░░░░░░░░░░░░░░ | 6 | 2.19 MiB |
 | 4 | C++ | **9.55%** | ██░░░░░░░░░░░░░░░░░░ | 19 | 1.04 MiB |
 | 5 | CSS | **6.16%** | █░░░░░░░░░░░░░░░░░░░ | 8 | 688.18 KiB |
@@ -177,7 +177,7 @@ When I'm not writing low-level systems or crafting desktop apps, you'll find me:
 **Languages found:** 12 · **Repositories scanned:** 43 (35 with language data, 0 accessible private, 2 forks) · **Detected code:** 10.91 MiB.
 **Other 2 languages:** 0.08% of detected code.
 
-**Last successful refresh:** 24 Dec 2026, 11:36:50 UTC · 24 Dec 2026, 13:36:50 EET (Kyiv)
+**Last successful refresh:** 24 Dec 2026, 18:51:00 UTC · 24 Dec 2026, 20:51:00 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all languages (not only the top ten), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
