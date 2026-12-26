@@ -164,20 +164,20 @@ When I'm not writing low-level systems or crafting desktop apps, you'll find me:
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
 | 1 | JavaScript | **33.05%** | ███████░░░░░░░░░░░░░ | 6 | 3.64 MiB |
-| 2 | TypeScript | **24.46%** | █████░░░░░░░░░░░░░░░ | 2 | 2.69 MiB |
-| 3 | Python | **19.92%** | ████░░░░░░░░░░░░░░░░ | 6 | 2.19 MiB |
-| 4 | C++ | **9.47%** | ██░░░░░░░░░░░░░░░░░░ | 19 | 1.04 MiB |
+| 2 | TypeScript | **24.50%** | █████░░░░░░░░░░░░░░░ | 2 | 2.70 MiB |
+| 3 | Python | **19.91%** | ████░░░░░░░░░░░░░░░░ | 6 | 2.19 MiB |
+| 4 | C++ | **9.46%** | ██░░░░░░░░░░░░░░░░░░ | 19 | 1.04 MiB |
 | 5 | CSS | **6.11%** | █░░░░░░░░░░░░░░░░░░░ | 8 | 688.18 KiB |
-| 6 | HTML | **5.14%** | █░░░░░░░░░░░░░░░░░░░ | 13 | 578.76 KiB |
+| 6 | HTML | **5.13%** | █░░░░░░░░░░░░░░░░░░░ | 13 | 578.76 KiB |
 | 7 | Java | **0.79%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 88.82 KiB |
 | 8 | Inno Setup | **0.60%** | ░░░░░░░░░░░░░░░░░░░░ | 2 | 67.91 KiB |
 | 9 | NSIS | **0.31%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 35.40 KiB |
 | 10 | PowerShell | **0.07%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 7.33 KiB |
 
-**Languages found:** 12 · **Repositories scanned:** 43 (35 with language data, 0 accessible private, 2 forks) · **Detected code:** 11.00 MiB.
+**Languages found:** 12 · **Repositories scanned:** 43 (35 with language data, 0 accessible private, 2 forks) · **Detected code:** 11.01 MiB.
 **Other 2 languages:** 0.08% of detected code.
 
-**Last successful refresh:** 26 Dec 2026, 18:55:13 UTC · 26 Dec 2026, 20:55:13 EET (Kyiv)
+**Last successful refresh:** 26 Dec 2026, 22:49:54 UTC · 27 Dec 2026, 00:49:54 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all languages (not only the top ten), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
